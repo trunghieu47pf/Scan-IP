@@ -41,8 +41,8 @@ jobs:
             "webDir": "dist"
           }
           EOF
-          npx cap add android --config capacitor.config.json
-          npx cap sync android --config capacitor.config.json
+          npx cap add android
+          npx cap sync android
 
       - name: Configure Android 16 (SDK 36) & LAN permissions
         run: |
