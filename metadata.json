@@ -1,0 +1,8 @@
+{
+  "name": "Scaner IP",
+  "description": "Ứng dụng quét địa chỉ IP trong mạng Wi-Fi nội bộ, kiểm tra cổng, đo độ trễ và tra cứu thiết bị dành cho điện thoại Android 16.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
