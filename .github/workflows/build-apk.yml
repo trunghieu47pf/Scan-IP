@@ -33,8 +33,14 @@ jobs:
       - name: Initialize Capacitor Android project
         run: |
           npm install @capacitor/core @capacitor/cli @capacitor/android --legacy-peer-deps
-          rm -f capacitor.config.ts capacitor.config.mts
-          printf 'const config = { appId: "com.scanip.app", appName: "Scan IP", webDir: "dist" };\nexport default config;\n' > capacitor.config.js
+          rm -f capacitor.config.ts capacitor.config.mts capacitor.config.json
+          cat << 'EOF' > capacitor.config.js
+          module.exports = {
+            appId: 'com.scanip.app',
+            appName: 'Scan IP',
+            webDir: 'dist'
+          };
+          EOF
           npx cap add android
           npx cap sync android
 
