@@ -34,7 +34,7 @@ jobs:
 
       - name: Initialize Capacitor Android project
         run: |
-  npm install @capacitor/core @capacitor/cli @capacitor/android --legacy-peer-deps
+          npm install @capacitor/core @capacitor/cli @capacitor/android --legacy-peer-deps
           npx cap add android
           npx cap sync android
 
